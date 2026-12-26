@@ -1,0 +1,6 @@
+{
+  "name": "WorldPulse Atlas",
+  "description": "Global cost-of-living comparison, purchasing power simulator, live world timezone map, and interactive city index.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
